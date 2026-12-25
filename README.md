@@ -2,9 +2,17 @@
 
 A macOS menu bar app that shows how hot your Mac is running, plus load, memory, storage, fans, power and battery.
 
-Requires an Apple silicon Mac on macOS 14 or later, and Xcode to build.
+Requires an Apple silicon Mac on macOS 14 or later. Sensor names have only been checked on an M5 Pro.
 
 ## Install
+
+1. Download the ZIP from [the latest release](https://github.com/MattModeCode/vitals/releases/latest), unzip it and move Vitals to your Applications folder.
+2. Open Vitals. It is signed locally and not notarized by Apple, so macOS blocks it the first time.
+3. Go to System Settings > Privacy & Security, scroll down and choose **Open Anyway**.
+
+## Build from source
+
+This needs Xcode 16 or later.
 
 ```bash
 ./build.sh && ditto Vitals.app /Applications/Vitals.app && open /Applications/Vitals.app
